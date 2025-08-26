@@ -1,10 +1,10 @@
-# effects_of_marijuana_legalization_on_car_accidents
+# Effects of Marijuana Legalization on Car Accidents
 A simple difference in differences analysis to explore whether marijuana legalization has led to any significant effect on automotive accidents.
 
-#Crash Rates After Legalization of Recreational Marijuana in Colorado and Washington D.C.
-###Kinsey Hall, Sebastian Steen
+# Crash Rates After Legalization of Recreational Marijuana in Colorado and Washington D.C.
+### Kinsey Hall, Sebastian Steen
 
-##Motivation and Research Question
+## Motivation and Research Question
 
 Colorado made history on December 10, 2012 when it became the first state to legalize recreational 
 marijuana in the United States. Decriminalization and legalization of marijuana has 
@@ -22,7 +22,7 @@ before and after the legalization of recreational marijuana, we will examine if 
 relationship between cannabis legalization and car crashes using a regression discontinuity
 research design.
 
-##Literature
+## Literature
 
 Since the legalization of marijuana is highly contested in some states, there is an
 abundance of available research on this topic. One impactful study from the American Journal of
@@ -35,7 +35,7 @@ rates, legalization of cannabis may not cause a significant increase in fatal ca
 on this topic is incredibly important for providing valuable information to policymakers when
 writing legislation on recreational marijuana usage.
 
-##Identification Challenges
+## Identification Challenges
 
 While this topic is fairly straightforward, there are some identification issues that we faced
 along the way while trying to identify this causal relationship. There is a chance that marijuana
@@ -57,7 +57,7 @@ substitute their alcohol use with marijuana use. In this case, the effects of ma
 become harder to measure, especially when considering the differences in how alcohol and
 marijuana respectively affect a driver&#39;s abilities and sensibilities.
 
-##Identification Approach
+## Identification Approach
 
 While not all the identification challenges could be met with the data available, we believe
 that creating a regression discontinuity model would be the best approach to finding a causal
@@ -73,7 +73,7 @@ of marijuana, the independent variable is the binned days and months with a disc
 the date of legalization, and the dependent variable is the crash rates. We seek to examine if there
 is a treatment effect on crash rates through the treatment of legalizing marijuana.
 
-##Data
+## Data
 
 The Colorado Department of Transportation has recorded crash data from 2010-2019 for
 the purpose of improving traffic safety and road conditions. The crash listing system records
@@ -91,7 +91,7 @@ The impairment of the driver, however, was not adequately reported on before 201
 any approach that includes this variable for a deeper understanding of the trends of marijuana
 legalization.
 
-##Results
+## Results
 
 Total crashes in the state of Colorado went from 100,984 crashes in 2012 from 107,675 in
 2013. However, this information does not tell us anything about the causal relationship between
@@ -192,7 +192,7 @@ In Washington DC, these results imply a small causal relationship between cannab
 legalization and an increase in car accidents. The most probable reason would be the increase in
 the propensity to drive under the influence of marijuana after legalization.
 
-##Conclusion
+## Conclusion
 
 Assuming that a higher crash rate leads to a higher crash mortality rate, the results we attain
 are inconsistent with the NCBI study “Crash Fatality Rates After Recreational Marijuana
@@ -204,7 +204,7 @@ clearer increased rate in their crash rate than Colorado, which could lead to fu
 differing treatment effects in urban and rural areas or the impact of accessible public
 transportation on this effect.
 
-##Works Cited
+## Works Cited
 
 Aydelotte, Jayson D et al. “Crash Fatality Rates After Recreational Marijuana Legalization in
 Washington and Colorado.” American journal of public health vol. 107,8 (2017):
